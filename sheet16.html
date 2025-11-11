@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript if .. else</h2>
+
+<p>A time-based greeting:</p>
+
+<p id="demo"></p>
+
+<script>
+const time = new Date().getHours();
+let greeting;
+if (time < 10) { //If the time is before 10 AM
+  greeting = "Good morning";
+} else if (time < 20) {
+  greeting = "Good day";//If time is between 10 AM and 8 PM
+} else {
+  greeting = "Good evening";//If time is after 8 PM
+}
+document.getElementById("demo").innerHTML = greeting;
+</script>
+
+</body>
+</html>
